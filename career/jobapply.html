@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apply Now | Careers | Kirubin Technologies</title>
+  <meta name="description" content="Apply for a job at Kirubin Technologies. Fill in your details and submit your application online." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" type="image/png" href="kirubinlogo-192.png" />
+  <link rel="stylesheet" href="styles.css?v=8" />
+  <script src="protect.js" defer></script>
+</head>
+<body>
+  <div class="bg-video"><video src="bg.mp4" autoplay loop muted playsinline></video></div>
+  <img class="watermark" src="kirubinlogo.webp" alt="" aria-hidden="true" />
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="pill" href="index.html">Career Home</a>
+    </div>
+  </nav>
+
+  <main class="page" id="app">
+    <div class="detail">
+      <a class="back" href="" id="backLink">&larr; Back to job details</a>
+      <article class="network-card" id="formCard">
+        <div class="network-card-head"><span class="label" id="codeLabel">Application</span><h4>Apply Now</h4></div>
+
+        <form id="applyForm" class="apply-form" novalidate>
+          <div class="field full">
+            <label for="role">Role</label>
+            <input id="role" name="role" type="text" readonly required />
+          </div>
+          <div class="field full">
+            <label for="fullName">As per Aadhaar Full Name and Last Name</label>
+            <input id="fullName" name="fullName" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="dob">Date of Birth (DD/MM/YYYY)</label>
+            <input id="dob" name="dob" type="text" inputmode="numeric" placeholder="DD/MM/YYYY" maxlength="10" aria-describedby="dobError" required />
+            <small class="field-error" id="dobError" role="alert" hidden></small>
+          </div>
+          <div class="field">
+            <label for="experience">Over all years of exp</label>
+            <input id="experience" name="experience" type="text" placeholder="e.g. 5 years" aria-describedby="expError" required />
+            <small class="field-error" id="expError" role="alert" hidden></small>
+          </div>
+          <div class="field full">
+            <label for="relevantExperience">Relevant Experience</label>
+            <input id="relevantExperience" name="relevantExperience" type="text" placeholder="e.g. 3 years" required />
+          </div>
+          <div class="field">
+            <label for="currentCompany">Current / Last Company</label>
+            <input id="currentCompany" name="currentCompany" type="text" placeholder="Enter NA if fresher" required />
+          </div>
+          <div class="field">
+            <label for="currentDesignation">Current / Last Designation</label>
+            <input id="currentDesignation" name="currentDesignation" type="text" placeholder="Enter NA if fresher" required />
+          </div>
+          <div class="field">
+            <label for="currentLocation">Current Location</label>
+            <input id="currentLocation" name="currentLocation" type="text" required />
+          </div>
+          <div class="field">
+            <label for="preferredLocation">Preferred Location</label>
+            <input id="preferredLocation" name="preferredLocation" type="text" required />
+          </div>
+          <div class="field full">
+            <label for="resume">Upload Resume</label>
+            <input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required />
+            <small>PDF, DOC or DOCX, up to 3 MB.</small>
+          </div>
+          <div class="field">
+            <label for="email">Email ID</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="linkedin">Linkedin</label>
+            <input id="linkedin" name="linkedin" type="url" placeholder="https://www.linkedin.com/in/..." required />
+          </div>
+          <div class="field full">
+            <label for="education">Educational Details (Qualification, College/University, Passed Out Year)</label>
+            <textarea id="education" name="education" rows="3" required></textarea>
+          </div>
+          <div class="field full">
+            <label for="ctc">Current / Last Drawn CTC</label>
+            <input id="ctc" name="ctc" type="text" required />
+          </div>
+          <div class="field">
+            <label for="fixedCtc">CTC Breakup - Fixed</label>
+            <input id="fixedCtc" name="fixedCtc" type="text" placeholder="e.g. 10 LPA" required />
+          </div>
+          <div class="field">
+            <label for="variableCtc">CTC Breakup - Variable</label>
+            <input id="variableCtc" name="variableCtc" type="text" placeholder="e.g. 2 LPA (enter 0 if none)" required />
+          </div>
+          <div class="field">
+            <label for="ectc">Expected CTC</label>
+            <input id="ectc" name="ectc" type="text" required />
+          </div>
+          <div class="field">
+            <label for="notice">Notice Period</label>
+            <select id="notice" name="notice" required>
+              <option value="">Select</option>
+              <option value="Immediate Joiner">Immediate Joiner</option>
+              <option value="Serving Notice">Serving Notice</option>
+              <option value="30 Days">30 Days</option>
+              <option value="60 Days">60 Days</option>
+              <option value="90 Days">90 Days</option>
+            </select>
+          </div>
+          <div class="field" id="lastWorkingBox" hidden>
+            <label for="lastWorkingDate">Last Working Date</label>
+            <input id="lastWorkingDate" name="lastWorkingDate" type="text" inputmode="numeric" placeholder="DD/MM/YYYY" maxlength="10" aria-describedby="lastWorkingError" required />
+            <small class="field-error" id="lastWorkingError" role="alert" hidden></small>
+          </div>
+
+          <!-- Screening questions shown only for Bajaj Finserv jobs (EXTRA_CLIENT in apply.js). -->
+          <div class="field full" data-extra hidden>
+            <label for="changeReason">Reason for change of last 2 organisations (in detail)</label>
+            <textarea id="changeReason" name="changeReason" rows="4" maxlength="2000" placeholder="For each of your last 2 organisations: name and detailed reason for leaving" required disabled></textarea>
+          </div>
+          <div class="field full" data-extra hidden>
+            <label for="offerInHand">Any offer in hand?</label>
+            <input id="offerInHand" name="offerInHand" type="text" placeholder="No, or Yes with details" required disabled />
+          </div>
+          <div class="field full" data-extra hidden>
+            <label for="sixDays">Are you OK with 6 days WFO (alternate Saturday working)?</label>
+            <select id="sixDays" name="sixDays" required disabled>
+              <option value="">Select</option>
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </div>
+          <div class="field full" data-extra hidden>
+            <label for="relocationReason">Reason for relocation to Pune (If you are moving from another location, share why you want to relocate to Pune)</label>
+            <textarea id="relocationReason" name="relocationReason" rows="3" maxlength="2000" placeholder="If you already live in Pune, mention that here" required disabled></textarea>
+          </div>
+          <div class="field" data-extra hidden>
+            <label for="tenth">10th %</label>
+            <input id="tenth" name="tenth" type="text" inputmode="decimal" placeholder="e.g. 82.5" required disabled />
+          </div>
+          <div class="field" data-extra hidden>
+            <label for="twelfth">12th %</label>
+            <input id="twelfth" name="twelfth" type="text" inputmode="decimal" placeholder="e.g. 78" required disabled />
+          </div>
+          <div class="field" data-extra hidden>
+            <label for="graduation">Graduation %</label>
+            <input id="graduation" name="graduation" type="text" inputmode="decimal" placeholder="e.g. 74.2" required disabled />
+          </div>
+
+          <div class="field full">
+            <label for="phone">Primary Phone Number</label>
+            <div class="inline-row">
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+919876543210" maxlength="16" required />
+              <button class="btn ghost" type="button" id="sendOtp">Send OTP</button>
+            </div>
+            <div class="inline-row otp-row" id="otpRow" hidden>
+              <input id="otp" name="otp" type="text" inputmode="numeric" maxlength="6" placeholder="6-digit code" autocomplete="one-time-code" />
+              <button class="btn ghost" type="button" id="verifyOtp">Verify</button>
+            </div>
+            <div id="recaptcha-container"></div>
+            <small id="otpMsg" role="status">Include the country code (for example +91). We will send a 6-digit code by SMS.</small>
+          </div>
+
+          <label class="consent full"><input type="checkbox" id="consent" name="consent" required />
+            <span>I agree to the processing of my details for recruitment as described in the <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <p class="form-msg" id="formMsg" role="alert"></p>
+          <div class="field full submit-row">
+            <button class="btn" type="submit" id="submitBtn">Submit</button>
+          </div>
+        </form>
+
+      </article>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="expPopup" role="alertdialog" aria-modal="true" aria-labelledby="expPopupTitle" aria-describedby="expPopupText" hidden>
+    <div class="modal-box">
+      <svg width="72" height="72" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 61 57H3Z" fill="#ffc533" stroke="#ffc533" stroke-width="4" stroke-linejoin="round"/><path d="M32 23v17" stroke="#111" stroke-width="6" stroke-linecap="round"/><circle cx="32" cy="49" r="3.6" fill="#111"/></svg>
+      <h3 id="expPopupTitle">Your experience does not match</h3>
+      <p id="expPopupRequired"></p>
+      <p id="expPopupText">To have your resume considered in future for roles at your experience level, please share it with <a href="mailto:recruitment@kirubintechnologies.biz">recruitment@kirubintechnologies.biz</a>.</p>
+      <button class="btn" type="button" id="expPopupOk">OK</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="thanks" role="dialog" aria-modal="true" aria-labelledby="thanksTitle" hidden>
+    <div class="modal-box">
+      <h3 id="thanksTitle">Thank you for applying</h3>
+      <p>Your application has been submitted. Our team will review your details and contact you if your profile matches.</p>
+      <button class="btn" type="button" id="thanksOk">OK</button>
+    </div>
+  </div>
+
+  <footer>&copy; <span id="year"></span> Kirubin Technologies. All rights reserved. · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://www.kirubintechnologies.biz/">kirubintechnologies.biz</a> · Last updated: <span id="updated">-</span></footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="config.js?v=2"></script>
+  <script src="apply.js?v=12"></script>
+</body>
+</html>

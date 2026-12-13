@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# /?job=ID -> server-rendered job page (head tags, JobPosting JSON-LD, crawlable content)
+RewriteCond %{QUERY_STRING} (^|&)job=[^&]+
+RewriteRule ^(index\.html)?$ job.php [L]
+
+# Home page (no ?job=) -> server-rendered job list
+RewriteCond %{QUERY_STRING} !(^|&)job=
+RewriteRule ^(index\.html)?$ home.php [L]

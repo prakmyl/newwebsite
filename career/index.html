@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Careers | Kirubin Technologies - IT, ITES, BPO &amp; KPO Jobs</title>
+  <meta name="description" content="Explore current job openings at Kirubin Technologies across IT, ITES, BPO and KPO. View roles, locations and experience required, and apply online." />
+  <meta name="keywords" content="Kirubin Technologies careers, jobs, IT jobs, BPO jobs, KPO jobs, ITES jobs, SAP jobs, Salesforce jobs, job openings India" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="author" content="Kirubin Technologies" />
+  <meta name="theme-color" content="#0045a1" />
+  <link rel="canonical" id="canonical-tag" href="https://careers.kirubintechnologies.biz/" />
+
+  <script>
+    (function() {
+      var hash = window.location.hash;
+      if (hash && hash.indexOf('#/job/') === 0) {
+        var jobId = decodeURIComponent(hash.replace('#/job/', '')).split('/').at(0).trim();
+        if (jobId) {
+          window.location.replace(window.location.origin + window.location.pathname + '?job=' + encodeURIComponent(jobId));
+          return;
+        }
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var queryJobId = params.get('job');
+      if (queryJobId) {
+        var canonical = document.getElementById('canonical-tag');
+        if (canonical) {
+          canonical.setAttribute('href', 'https://careers.kirubintechnologies.biz/?job=' + encodeURIComponent(queryJobId.trim()));
+        }
+      }
+    })();
+  </script>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kirubin Technologies" />
+  <meta property="og:title" content="Careers | Kirubin Technologies" />
+  <meta property="og:description" content="Current job openings across IT, ITES, BPO and KPO. Find your next role at Kirubin Technologies." />
+  <meta property="og:url" content="https://careers.kirubintechnologies.biz/" />
+  <meta property="og:image" content="https://careers.kirubintechnologies.biz/kirubinlogo-192.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Careers | Kirubin Technologies" />
+  <meta name="twitter:description" content="Current job openings across IT, ITES, BPO and KPO." />
+  <meta name="twitter:image" content="https://careers.kirubintechnologies.biz/kirubinlogo-192.png" />
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Kirubin Technologies Careers","url":"https://careers.kirubintechnologies.biz/","publisher":{"@type":"Organization","name":"Kirubin Technologies","url":"https://kirubintechnologies.biz","logo":"https://careers.kirubintechnologies.biz/kirubinlogo-192.png"}}
+  </script>
+  <link rel="icon" type="image/png" href="kirubinlogo-192.png" />
+  <link rel="stylesheet" href="styles.css?v=10" />
+  <script src="protect.js" defer></script>
+
+  <!-- Google Analytics 4 (page views are sent from app.js on each route change) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HHH26SGLYR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HHH26SGLYR', { send_page_view: false });
+  </script>
+</head>
+<body>
+  <div class="bg-video"><video src="INTERVIEW.mp4" autoplay loop muted playsinline></video></div>
+  <img class="watermark" src="kirubinlogo.webp" alt="" aria-hidden="true" />
+
+  <nav class="nav" id="nav" hidden>
+    <div class="nav-inner">
+      <a class="pill" data-spa-link href="./">Career Home</a>
+    </div>
+  </nav>
+
+  <main class="page" id="app" aria-live="polite"></main>
+
+  <footer>&copy; <span id="year"></span> Kirubin Technologies. All rights reserved. · <a href="privacy-policy.html" id="privacyLink">Privacy Policy</a> · <a href="https://kirubintechnologies.biz">kirubintechnologies.biz</a> · Last updated: <span id="updated">-</span></footer>
+
+  <script>
+    var modified = new Date(document.lastModified);
+    if (!isNaN(modified)) {
+      document.getElementById('updated').textContent = modified.toLocaleString('en-IN', {
+        timeZone: 'Asia/Kolkata', day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: true
+      }) + ' IST';
+    }
+  </script>
+
+  <script src="config.js"></script>
+  <script src="app.js?v=18"></script>
+</body>
+</html>
